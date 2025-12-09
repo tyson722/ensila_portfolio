@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.hero {
+  height: 100vh;
+}
+
+.hero-title {
+  font-size: 4rem;
+}
+
+.hero span {
+  color: #00ffd5;
+}
+
+.hero-text {
+  font-size: 1.5rem;
+}
+
+.section {
+  padding: 100px 20px;
+}
+
+.skill-card, .project-card {
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: 0.3s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px #00ffd5;
+}
+
+.btn-glow {
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: #00ffd5;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 20px #00ffd5;
+  transition: 0.3s;
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 40px #00ffd5;
+}
+
+
+
+.light-mode .skill-card,
+.light-mode .project-card,
+.light-mode .info-box {
+  background: rgba(0,0,0,0.1);
+  color: black;
+}
+
+.toggle-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+  background: #00ffd5;
+  color: black;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== TYPING EFFECT ===== */
+.typing {
+  font-size: 2rem;
+  border-right: 3px solid #00ffd5;
+  padding-right: 5px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 15px;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+/* ===== FORM GLOW ANIMATION ===== */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 15px #00ffd5;
+}
+
+.home-photo {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #00ffd5;
+  box-shadow: 0 0 30px #00ffd5;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation for professional look */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* ✅ MOBILE RESPONSIVE FIX */
+@media (max-width: 768px) {
+
+  .section {
+    padding-top: 120px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .home-photo {
+    width: 200px;
+    margin-top: 25px;
+  }
+
+  .btn-glow {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    margin: 12px auto;
+  }
+
+  .navbar {
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+}
+
+/* ✅ FIX PARTICLES LAYER (CLEAN VERSION) */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+/* ✅ MOBILE RESPONSIVE FIX (PROFESSIONAL) */
+@media (max-width: 768px) {
+
+  .hero {
+    height: auto;
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+
+  .hero-title,
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .hero-text {
+    font-size: 1.1rem;
+  }
+
+  .home-photo {
+    width: 200px;
+    height: 200px;
+    margin-top: 25px;
+  }
+
+  .btn-glow {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    margin: 12px auto;
+  }
+
+  .navbar {
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+  .navbar-collapse {
+    background: rgba(0, 0, 0, 0.95);
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0;
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+}
